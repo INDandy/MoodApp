@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp">
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/tvGreeting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MoodBoard Hari Ini"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Input mood pakai klik TextView -->
+    <TextView
+        android:id="@+id/tvMoodInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Klik untuk pilih mood 😄 😐 😢 😡 😴"
+        android:padding="12dp"
+        android:background="@android:color/darker_gray"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Tombol simpan mood -->
+    <Button
+        android:id="@+id/btnSaveMood"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Simpan Mood"
+        android:backgroundTint="@color/teal_700"
+        android:textColor="@android:color/white"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Pemisah -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDD"
+        android:layout_marginVertical="20dp" />
+
+    <!-- Mood Wallpaper -->
+    <TextView
+        android:id="@+id/tvMoodWallpaper"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:gravity="center"
+        android:text="Wallpaper Mood"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:background="#90CAF9"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp" />
+
+    <!-- Riwayat Mood -->
+    <TextView
+        android:id="@+id/tvMoodHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Riwayat Mood Kamu:"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvMoodList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Belum ada data."
+        android:paddingTop="8dp" />
+
+</LinearLayout>
